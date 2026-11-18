@@ -89,20 +89,20 @@ No console errors.
 # 👑 The Princess of My Heart — `princess-day.html`
 
 A second, standalone surprise: a complete Princess Day kingdom in **one HTML file**
-(no build step). Open it, tap **Enter your magical kingdom**, and scroll through
-nine chapters: love letter, 10 reasons, the royal gift room (9 gifts + a locked
-Mystery Forever Gift), a live crown-selfie mirror, a rose garden, a memories
-timeline, a wish under the stars, a promise, and the grand finale.
+(no build step, ~4.9 MB). Open it, tap **Enter your magical kingdom**, and scroll
+through eight chapters: love letter, 10 reasons, the royal gift room (9 gifts + a
+locked Mystery Forever Gift), a live crown-selfie mirror, a rose garden, a wish
+under the stars, a promise, and the grand finale.
+
+**Music.** *Raanjhan* is embedded inside the file (re-encoded to 128 kbps) and
+starts softly when she taps Enter; it loops, and the MUSIC button pauses/resumes it.
 
 **Crown selfie camera.** Uses the front camera plus MediaPipe Face Landmarker
 (GPU, with CPU fallback) to keep a crown on her head in real time: it scales with
 her face, tilts with her head and sits above the forehead. Four crowns, four
 frames, size/height sliders, drag-and-pinch manual placement, and a "use a photo"
 fallback. The photo downloads as a JPEG. Everything runs on the device and nothing
-is uploaded. The camera needs `https://` or `localhost`; GitHub Pages works.
+is uploaded. The live camera needs `https://` or `localhost`; GitHub Pages works.
 
-**Personalise it (Prince's Studio).** The ✏️ button (bottom-left) lets you set her
-name, edit the letter, add photos and captions to the memories, and pick a song.
-Then press **Download personalised kingdom** and send *that* file to her. Your
-photos are embedded and the studio is hidden in her copy (add `#edit` to the URL
-to bring it back).
+**Her name.** Optional: open the file in a text editor, find
+`const DATA = { herName: '', letter: '' };` and type her name between the quotes.
