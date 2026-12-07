@@ -1,6 +1,10 @@
 # RYCO PROTEIN logo files
 
-Six logo directions. Start with `ryco-logo-concepts-overview.png` to see them side by side.
+Fifteen logo directions, plus the RY / CO split versions. To see them side by side, start with:
+
+- `ryco-logo-concepts-overview.png`: round 1 (01–06)
+- `ryco-logo-round2-overview.png`: round 2 (07–15)
+- `ryco-logo-ry-co-split-overview.png`: RY / CO split versions
 
 | Folder | Direction | Colours |
 |---|---|---|
@@ -10,6 +14,16 @@ Six logo directions. Start with `ryco-logo-concepts-overview.png` to see them si
 | `04-velocity` | Bold italic with a speed cut | Cobalt `#1B2FE0`, Volt `#D4FF3A`, White |
 | `05-daily-dot` | Lowercase, the o is a dot that changes colour per flavour | Forest `#1F3B2D`, Apricot `#F2842C`, Oat `#F2EADF` |
 | `06-block` | RY / CO stacked in a square tile | Grape `#4B2A84`, Sun `#FFC93C`, Cream `#F3ECDD` |
+| `07-power-bolt` | The R's leg is a lightning bolt | Black `#0B0B0C`, Volt Yellow `#FFD400`, White |
+| `08-titan-shield` | A bold R in a crest shield | Crimson `#C8102E`, Gold `#E8B54A`, Ink `#121317` |
+| `09-bull` | Geometric bull head mascot | Bronze `#C47A33`, Charcoal `#17181A`, Cream `#F1E6D3` |
+| `10-lifter` (body type) | The Y is a lifter holding a barbell overhead | Navy `#0A1F44`, Sky `#2FA8FF`, White |
+| `11-v-shape` (body type) | Muscular V-shape torso symbol | Charcoal `#16171A`, Orange `#FF6A13`, White |
+| `12-stencil` | Military stencil cuts | Olive `#3E4A2C`, Sand `#E6D9BD`, Blaze `#F26A1B` |
+| `13-varsity` | Arched college letters with outlines | Maroon `#6E1423`, Gold `#F2B33D`, Cream `#F6EEDC` |
+| `14-premium-serif` | Calm premium serif with a seal | Espresso `#2A1E17`, Cream `#F3ECE1`, Brass `#B08A45` |
+| `15-power-on` | The O is a power-on button | Graphite `#101214`, Neon `#2EE66B`, White |
+| `16-ry-co-split` | RY over CO in six styles (Hex Core, Power Bolt, Titan Shield, Lifter, Stencil, Premium Serif) | As the style it comes from |
 
 ## Which file to use
 
@@ -19,12 +33,16 @@ Six logo directions. Start with `ryco-logo-concepts-overview.png` to see them si
 - `one-colour` versions are for single-colour printing, rubber stamps, embossing on the tub or scoop, and engraving.
 - `app-icon` is a ready-made rounded square for app icons, favicons and social profile pictures.
 - `01-hex-core/range/` holds the symbol in four example colours for colour-coding a product range.
+- `for-yellow-bg` (07) is the all-black version for yellow backgrounds.
+- In `16-ry-co-split`, `one-line` puts PROTEIN beside the RY / CO block, `stacked` puts it underneath for square spaces, and `block` is the RY / CO mark alone.
 
 ## Fonts
 
 All letters are converted to shapes, so nobody needs to install fonts to open the files.
 The typefaces used are free for commercial use under the SIL Open Font License:
-Archivo (01, 06), Unbounded (02), Sora (03), Kanit (04), Outfit (05).
+Archivo (01, 06, 07, 08, 10, 11, 12, 15), Unbounded (02), Sora (03), Kanit (04), Outfit (05),
+Big Shoulders Display (09), Saira Stencil One (12), Alfa Slab One (13), Fraunces (14).
+For body text on labels and the website, Archivo pairs with every direction.
 
 ## Before you print
 
